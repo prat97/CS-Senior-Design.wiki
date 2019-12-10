@@ -1,6 +1,6 @@
 Welcome to the CS-Senior-Design wiki!
 
-Project Members
+#Project Members
 
 Smit Patel, Patel3sb@mail.uc.edu
 Prathamesh B., bramhapc@mail.uc.edu
