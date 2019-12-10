@@ -1,5 +1,3 @@
-Table of Contents for Fall Design Report
-
 1. Project Abstract with Team names and Advisor name. 
 2. Project Description
 3. User Stories and Design Diagrams
