@@ -4,28 +4,20 @@
 
 Currently, there is not a way to determine the exact amount of rainfall and erosion experienced by structures specific to the University of Cincinnati. Our project aims to address this by implementing measuring and communication devices to analyze rainfall data for display via a mobile or desktop web app.
 
-***
-
 ## Problem Statement
 
 The data analyzed by this project can be used to estimate the stress and erosion that is put on the structures here, which can be used to determine when maintenance should be performed and prevent potentially deadly accidents from occurring in the event of a failure.
-
-***
 
 ## Inadequacy of Current Solutions to Problem
 
 The rainfall can currently be estimated for the entire region of Cincinnati, but this is likely to differ from the amount of rainfall that the University of Cincinnati experiences.
 
-***
-
 ## Background Knowledge
 
 * Smit - C#, SQL, Python, Java, Arduino Boards, and other data analysis sensors
-* Prathamesh - C#, Java, Python
+* Prathamesh - C#, Java, Python, MySQL
 * Collin - Java, Python, HTML & CSS (Web Development), SQL, Mobile Application Development
 * Jessica - C#, SQL, HTML & CSS (Web Development), Arduino Boards
-
-***
 
 ## Goals and Expectations
 
