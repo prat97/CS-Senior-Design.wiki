@@ -7,15 +7,15 @@
 
 # Design Diagrams
 
-## Level 0
+## Level 0 - (Data flow from rainfall to Construction Manager)
 
 ![](https://raw.githubusercontent.com/prat97/CS-Senior-Design/master/Design_Diagrams/Diagram1.png)
 
-## Level 1
+## Level 1 - (Data flow from rainfall to UC Students)
 
 ![](https://raw.githubusercontent.com/prat97/CS-Senior-Design/master/Design_Diagrams/Diagram2.png)
 
-## Level 2
+## Level 2 - (Data flow from rainfall to UC Professors to Students)
 
 ![](https://raw.githubusercontent.com/prat97/CS-Senior-Design/master/Design_Diagrams/Diagram3.png)
 
