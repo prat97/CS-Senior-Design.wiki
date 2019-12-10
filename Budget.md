@@ -2,10 +2,10 @@
 
 # Items 
 
-* Arduino Uno Board - Cost 5.86
-* Ultrasonic Sensor - Cost .59
-* Wifi Module - Cost 1.26
-* Graduated Cylinder - Cost .99
+* Arduino Uno Board - Cost $15.98
+* Ultrasonic Sensor - Cost $9.59
+* Wifi Module - Cost $11.29
+* Graduated Cylinder - Cost $8.99
 
 **Source (include address)**			
 * [Arduino Uno Board -Amazon Link](https://www.amazon.com/Arduino-Development-Microcontroller-ATmega328-ATMEGA16U2/dp/B07V9VGXFS/ref=sr_1_1_sspa?keywords=arduino+uno+board&qid=1575392782&sr=8-1-spons&psc=1&smid=A3K8TFTWXTZXAT&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzVFkwN1BLWEpURVlTJmVuY3J5cHRlZElkPUEwNTExNjM0MUZGWlZHTEhPVjQ4WSZlbmNyeXB0ZWRBZElkPUEwMjQ2MjUyMk1FTjdHQ0NXU1NHOCZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)				
