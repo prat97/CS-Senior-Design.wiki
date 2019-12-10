@@ -1,6 +1,6 @@
 ## List of items we got reimbursed for
 
-#Items 
+# Items 
 
 * Arduino Uno Board - Cost 5.86
 * Ultrasonic Sensor - Cost .59
