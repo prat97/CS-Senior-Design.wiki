@@ -1,4 +1,4 @@
-# UC Rainfall Analysis**
+# UC Rainfall Analysis
 
 ## Project Background Description
 
